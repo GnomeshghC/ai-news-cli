@@ -1,0 +1,21 @@
+{
+  "name": "ai-news-cli",
+  "version": "1.0.0",
+  "description": "AI新闻聚合CLI工具",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "keywords": ["ai", "news", "rss", "cli"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "rss-parser": "^3.13.0",
+    "date-fns": "^3.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "tsx": "^4.7.2",
+    "typescript": "^5.4.5"
+  }
+}
